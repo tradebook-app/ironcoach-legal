@@ -2,7 +2,7 @@
 
 **Last updated:** August 19, 2026
 
-These Terms of Service ("Terms") govern your use of the Fitzella mobile application ("the App"), provided by Ahmad Yassine ("we," "our," "us"). By using the App, you agree to these Terms.
+These Terms of Service ("Terms") govern your use of the Fitzella mobile application ("the App"), provided by IronCoach AB ("we," "our," "us"). By using the App, you agree to these Terms.
 
 ## 1. Eligibility
 
@@ -38,11 +38,11 @@ We reserve the right to suspend or terminate your account if you violate these T
 
 ## 7. Intellectual Property
 
-All content, branding, and code within the App, excluding your personal logged data, are the property of Ahmad Yassine / Fitzella and may not be copied or redistributed without permission.
+All content, branding, and code within the App, excluding your personal logged data, are the property of IronCoach AB / Fitzella and may not be copied or redistributed without permission.
 
 ## 8. Limitation of Liability
 
-To the fullest extent permitted by law, Fitzella and its creator shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App, including but not limited to injury, data loss, or subscription billing disputes handled by third-party platforms.
+To the fullest extent permitted by law, Fitzella and IronCoach AB shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App, including but not limited to injury, data loss, or subscription billing disputes handled by third-party platforms.
 
 ## 9. Changes to These Terms
 
